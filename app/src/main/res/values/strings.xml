@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">Bubble Launcher</string>
+    <string name="bubble_apps_title">Apps in bubble</string>
+    <string name="bubble_empty">No apps selected</string>
+    <string name="bubble_notification_channel">Bubble mode</string>
+    <string name="bubble_notification_text">Tap to open Bubble Launcher</string>
+    <string name="bubble_notification_title">Bubble mode active</string>
+    <string name="bubble_stop">Stop</string>
+    <string name="cannot_launch">Cannot launch this app</string>
+    <string name="enable_bubble">Enable floating bubble</string>
+    <string name="overlay_permission_required">Allow display over other apps to enable bubble</string>
+</resources>
